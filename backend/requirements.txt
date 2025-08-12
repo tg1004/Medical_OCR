@@ -1,0 +1,4 @@
+pdf2image
+opencv_python
+pytesseract
+Pillow
